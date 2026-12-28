@@ -691,6 +691,44 @@
   }
   .ed-dir-rail {
     position: static;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px 16px;
+    align-items: start;
+    padding-bottom: 4px;
+  }
+  .ed-dir-rail > :nth-child(1),
+  .ed-dir-rail > :nth-child(2),
+  .ed-dir-rail > :nth-child(3),
+  .ed-dir-rail > :nth-child(6) {
+    grid-column: 1 / -1;
+  }
+  .ed-dir-rail .ed-dir-filters {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 16px;
+    padding: 4px 0 8px;
+    border-top: none;
+    scrollbar-width: none;
+  }
+  .ed-dir-rail .ed-dir-filters::-webkit-scrollbar {
+    display: none;
+  }
+  .ed-dir-rail .ed-dir-filters button {
+    white-space: nowrap;
+    flex: 0 0 auto;
+    padding: 4px 0;
+  }
+  .ed-dir-rail .ed-actions {
+    margin-top: 2px !important;
+    gap: 10px;
+  }
+  .ed-dir-rail .ed-actions .action {
+    min-height: 38px;
+    padding: 0 16px;
+    font-size: 11px;
   }
   .ed-dir-preview {
     display: none;

@@ -47,6 +47,8 @@ function Cover() {
               ][j]
             }
             aria-hidden={i !== j}
+            loading={j === 0 ? "eager" : "lazy"}
+            decoding={j === 0 ? "sync" : "async"}
             fetchPriority={j === 0 ? "high" : "low"}
           />
         ))}

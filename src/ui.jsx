@@ -23,6 +23,7 @@ export function Photo({ id, alt = "", className = "", eager = false, style }) {
         <img
           alt={alt}
           loading={eager ? "eager" : "lazy"}
+          decoding={eager ? "sync" : "async"}
           referrerPolicy="no-referrer"
           src={imgSrc}
           onError={() => setFailed(true)}

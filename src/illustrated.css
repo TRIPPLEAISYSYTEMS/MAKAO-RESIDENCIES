@@ -1243,21 +1243,85 @@ body {
 }
 
 @media (max-width: 740px) {
+  :root {
+    --head: 62px;
+  }
+  header {
+    height: var(--head);
+    padding: 0 14px;
+  }
+  header.clear {
+    height: 70px;
+    padding: 0 14px;
+  }
+  header:has(.brand) {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 10px;
+    align-items: center;
+  }
+  header:has(.brand) .hamburger {
+    font-size: 0;
+    width: 34px;
+    min-height: 36px;
+    gap: 0;
+    justify-content: center;
+  }
+  header:has(.brand) .hamburger i {
+    width: 24px;
+  }
+  header:has(.brand) .brand {
+    position: static;
+    left: auto;
+    transform: none;
+    justify-self: start;
+    width: 92px;
+  }
+  header .tools {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    justify-self: end;
+  }
+  header:has(.brand) .mydays,
+  header .mydays {
+    position: static !important;
+    left: auto !important;
+    width: 34px;
+    height: 34px;
+    min-height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  header .reserve,
+  header:has(.brand) .reserve {
+    height: 36px;
+    padding: 0 13px;
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
   .theme-toggle-text {
     display: none;
   }
   .theme-toggle {
     padding: 0;
-    width: 36px;
+    width: 34px;
+    height: 34px;
+    min-height: 34px;
     justify-content: center;
   }
   .dial:not([hidden]) {
-    grid-template-columns: minmax(92px, 36%) 1fr;
-    gap: 14px;
-    padding-inline: 16px;
+    grid-template-columns: minmax(86px, 34%) 1fr;
+    gap: 12px;
+    padding-inline: 14px 20px;
   }
   .dial:not([hidden]) > span[aria-hidden="true"] {
     display: none;
+  }
+  .dial .arc {
+    margin-right: 12px;
   }
   .currentMoment {
     display: flex;
@@ -1268,7 +1332,7 @@ body {
     white-space: normal;
   }
   .currentMoment em {
-    font-size: 13px;
+    font-size: 12.5px;
     line-height: 1.05;
   }
   .arc-celestial {
@@ -1278,6 +1342,24 @@ body {
   .arc-celestial svg {
     width: 13px;
     height: 13px;
+  }
+  .ed-page {
+    padding: 20px 16px 64px;
+  }
+  .ed-dir-row {
+    gap: 12px;
+    padding: 18px 0;
+  }
+  .ed-dir-row .photo {
+    width: 84px;
+    min-width: 84px;
+    aspect-ratio: 4 / 3;
+  }
+  .ed-dir-name {
+    font-size: clamp(18px, 5vw, 24px);
+  }
+  .ed-dir-index {
+    font-size: clamp(18px, 5vw, 24px);
   }
 }
 
