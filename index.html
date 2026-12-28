@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#faf7ef" />
+    <meta
+      name="description"
+      content="Discover, post, and book curated BnBs and architectural houses on MAKAO. Explore realistic photography, transparent pricing, and interactive 3D interiors."
+    />
+    <meta property="og:title" content="MAKAO — Curated Houses, BnBs & 3D Tours" />
+    <meta
+      property="og:description"
+      content="Post your house or BnB with realistic photos, nightly pricing breakdowns, and interactive 3D interior exploration."
+    />
+    <link rel="icon" href="%BASE_URL%marvena.svg" type="image/svg+xml" />
+    <title>MAKAO — Curated Houses &amp; BnBs</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("makao.theme.v1");
+          if (t === "dark" || t === "light") {
+            document.documentElement.setAttribute("data-theme", t);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
